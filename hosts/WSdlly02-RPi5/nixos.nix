@@ -65,7 +65,7 @@ in
 inputs.nixpkgs-unstable.lib.nixosSystem rec {
   specialArgs = { inherit inputs; };
   system = "aarch64-linux";
-  pkgs = pkgs' system;
+  pkgs = pkgs' { inherit system; };
   modules = [
     inputs.agenix.nixosModules.default
     hostModule

@@ -75,7 +75,7 @@
     // forExposedSystems (
       system:
       let
-        pkgs = pkgs' system;
+        pkgs = pkgs' { inherit system; };
         exposedPackages = import ./pkgs { inherit inputs pkgs; };
       in
       {

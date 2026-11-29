@@ -53,7 +53,7 @@ let
 in
 inputs.home-manager.lib.homeManagerConfiguration {
   extraSpecialArgs = { inherit inputs; };
-  pkgs = pkgs' "x86_64-linux";
+  pkgs = pkgs' { system = "x86_64-linux"; };
   modules = [
     inputs.quadlet-nix.homeManagerModules.quadlet
     homeModule
