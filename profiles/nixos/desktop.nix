@@ -87,6 +87,7 @@
     [
       anki
       bilibili
+      blender
       crosspipe
       ddcutil
       fsearch
