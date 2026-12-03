@@ -38,9 +38,22 @@ nix flake check
 ./remote-deploy.py wsdlly02-srv-jp
 ```
 
+### 编辑与恢复 agenix 密文
+
+在 PC 上进入对应的密文目录，用个人 age 管理钥编辑文件。例如：
+
+```bash
+cd hosts/WSdlly02-SRV-JP/secrets
+agenix -i ~/.config/age/agenix.key -e xray.json.age
+```
+
+管理员可以编辑全部四份密文。PC 和 RPi5 的主机身份可解密 `profiles/secrets/easytier-secret.age`，SRV-JP 的主机身份可解密其 `secrets/` 下的三份配置。各机启动时使用本机的 `/var/lib/agenix/host.key`。私钥在仓库之外，公钥集中在 [recipients.nix](profiles/secrets/recipients.nix)。
+
+备份 PC 个人密钥时一并保存 `~/.config/age/agenix.key`。主机重装时恢复该机的 `host.key`（root 所有，权限 `0600`），或用 `age-keygen -pq` 生成替代身份，更新对应主机公钥，并在 PC 上从相应密文目录运行 `agenix -i ~/.config/age/agenix.key -r` 后部署。
+
 ### SRV-JP 首次从 Quadlet 切换到原生服务
 
-Hysteria、Xray 和 Yunzhizuo 的 Cloudflare Tunnel 由 NixOS 管理。三份密文和收件人规则在 [secrets/](hosts/WSdlly02-SRV-JP/secrets/)。在该目录用 `agenix -e 文件名.age` 编辑。重装时先恢复 SRV-JP 的 SSH 主机私钥，或用管理员密钥为新主机重新加密。
+Hysteria、Xray 和 Yunzhizuo 的 Cloudflare Tunnel 由 NixOS 管理。三份密文和收件人规则在 [secrets/](hosts/WSdlly02-SRV-JP/secrets/)。
 
 首次切换时，先在 PC 运行 `./remote-deploy.py wsdlly02-srv-jp --build-only`。在 VPS 上以 `wsdlly02` 导出旧 Xray 的配置卷供回退，再停止三个旧用户服务，复制 Hysteria 的现有 ACME 账户和证书。
 

@@ -95,6 +95,7 @@ let
         };
       };
 
+      age.identityPaths = [ "/var/lib/agenix/host.key" ];
       age.secrets = {
         hysteria.file = ./secrets/hysteria.yaml.age;
         xray.file = ./secrets/xray.json.age;

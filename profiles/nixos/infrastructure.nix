@@ -197,6 +197,7 @@
       webui = pkgs.metacubexd;
     };
 
+    age.identityPaths = [ "/var/lib/agenix/host.key" ];
     age.secrets = {
       easytier-secret.file = ../secrets/easytier-secret.age;
     };
