@@ -86,6 +86,7 @@
     with pkgs;
     [
       anki
+      antigravity-hub
       bilibili
       blender
       crosspipe
@@ -96,7 +97,6 @@
       microsoft-edge
       mpv
       obsidian
-      pass-wayland
       qbittorrent-enhanced
       qq
       qtscrcpy
@@ -107,7 +107,6 @@
       wechat
       wl-clipboard-rs
       wpsoffice-cn
-      zed-editor
     ]
     ++ [
       kdePackages.sddm-kcm

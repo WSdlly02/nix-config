@@ -16,10 +16,7 @@
   environment.systemPackages = with pkgs; [
     mindustry-wayland
     (prismlauncher.override {
-      jdks = [
-        zulu27
-      ];
-      textToSpeechSupport = false;
+      jdks = [ zulu27 ];
     })
     heroic
     mangohud
