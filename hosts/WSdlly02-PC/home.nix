@@ -18,6 +18,7 @@ let
           # duplicate-file-finder
           # mihomo-updater
 
+          dcg
           ffmpeg
           telegram-desktop
 

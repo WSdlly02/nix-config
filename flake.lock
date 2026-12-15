@@ -45,11 +45,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796968378,
-        "narHash": "sha256-ti6dCNXPCNpwXWJreE7+YzHrRhCW3GkxxRFUzGGjb/0=",
+        "lastModified": 1797329101,
+        "narHash": "sha256-SQeNInEhQ0iM+bzHwGRGxistmPKhdYmpGNdCR1DMaRs=",
         "owner": "ilysenko",
         "repo": "codex-desktop-linux",
-        "rev": "57bc183cdba8b66d78157b239c9ebee40766ba8b",
+        "rev": "93d0eba3f0d212af44c0f7334d092b4125a2d870",
         "type": "github"
       },
       "original": {
@@ -57,6 +57,26 @@
         "ref": "main",
         "repo": "codex-desktop-linux",
         "type": "github"
+      }
+    },
+    "deterministic-constrained-generator": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797334059,
+        "narHash": "sha256-DGCpj/cLhUcbPBlYPmTmaQr6zvZBlc1ulobyglCRFmE=",
+        "ref": "refs/heads/main",
+        "rev": "cbaec9647165f0b2785b49dcae00cfaf1f1f5dbe",
+        "revCount": 6,
+        "type": "git",
+        "url": "ssh://git@github.com/WSdlly02/deterministic-constrained-generator.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/WSdlly02/deterministic-constrained-generator.git"
       }
     },
     "flake-compat": {
@@ -100,11 +120,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796790674,
-        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+        "lastModified": 1797319809,
+        "narHash": "sha256-T/W6s4fheYYbXMl5tEBDze285vLfC+EenwV7xyW8bRU=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+        "rev": "e2161c597c8ffcb518c28dd47bbd16db28a7cc9c",
         "type": "github"
       },
       "original": {
@@ -142,11 +162,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796106916,
-        "narHash": "sha256-Z79k291K8N8zbDJDyV10uNoJNujVqGWs8su8bQ/USaA=",
+        "lastModified": 1797337746,
+        "narHash": "sha256-aD8PbmWpqcoqNWgrkNrn+5FFae4q3c/HXhgU2pwT5yY=",
         "owner": "WSdlly02",
         "repo": "my-codes",
-        "rev": "4b2207740797e774b46b7001a5d19f9500331dbd",
+        "rev": "688966547930f2eed66a0d203bc5d0d021a84875",
         "type": "github"
       },
       "original": {
@@ -164,11 +184,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796862962,
-        "narHash": "sha256-n9qu+l9Jg17z411vKhA66TielQtQVNqksrh4iAwoUYg=",
+        "lastModified": 1797096694,
+        "narHash": "sha256-v1KzB3kZJOVwoT+qkSR74HQUAibiY2IwQQ2b5mkOLv0=",
         "owner": "nix-community",
         "repo": "NixOS-WSL",
-        "rev": "c3d52288eab6bdadab14f658c426727278e8176d",
+        "rev": "6a2ea98aec4075b2f2c255c75727f77fee7783ff",
         "type": "github"
       },
       "original": {
@@ -180,11 +200,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk=",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "lastModified": 1797189117,
+        "narHash": "sha256-zsKOzohNknKI3FfrbWAdSFvq2di/VyGUHtca4IMzQO8=",
+        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.xz?lastModified=1796840808&rev=a349d4b3ce421fa2a68b233bf13609665ebf0884"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1142255.39b5f66b5e5b/nixexprs.tar.xz?lastModified=1797189117&rev=39b5f66b5e5b20ccd09f8bb68dfb44126068fe94"
       },
       "original": {
         "type": "tarball",
@@ -227,6 +247,7 @@
         "agenix": "agenix",
         "atrust-rs": "atrust-rs",
         "codex-desktop-linux": "codex-desktop-linux",
+        "deterministic-constrained-generator": "deterministic-constrained-generator",
         "home-manager": "home-manager",
         "my-codes": "my-codes",
         "nixos-wsl": "nixos-wsl",
@@ -259,11 +280,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796990267,
-        "narHash": "sha256-YPPOTs4FocTMPLta/IAMNIKxwPGHg2TJ+ebWK+jJGnA=",
+        "lastModified": 1797297913,
+        "narHash": "sha256-ZGPSamuinjc4Yjn+0Ai1LQ4h8jsZdImJJ9UvVilYiLo=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "3185a61674133a307b2516f6293dde4d3a91ccd2",
+        "rev": "e249e8772f90aaa8b0d7ee44e34ac06ff7c16c95",
         "type": "github"
       },
       "original": {

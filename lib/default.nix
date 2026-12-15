@@ -19,6 +19,7 @@ rec {
       }
       // config;
       overlays = [
+        inputs.deterministic-constrained-generator.overlays.default
         inputs.my-codes.overlays.default
         inputs.self.overlays.default
 

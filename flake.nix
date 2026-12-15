@@ -1,9 +1,14 @@
 {
   description = "WSdlly02's NixOS flake";
   inputs = {
+    # Private inputs
     atrust-rs = {
       url = "git+ssh://git@github.com/WSdlly02/atrust-rs.git";
       flake = false;
+    };
+    deterministic-constrained-generator = {
+      url = "git+ssh://git@github.com/WSdlly02/deterministic-constrained-generator.git";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     prismagent = {
       url = "git+ssh://git@github.com/WSdlly02/PrismAgent.git";
