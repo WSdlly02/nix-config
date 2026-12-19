@@ -93,7 +93,7 @@
             nixpkgs-unstable = pkgs;
           };
         packages."${system}" = {
-          pkg-in-env = pkgs.callPackage ./lib/pkg-in-env.nix { inherit inputs; };
+          codex-latest = pkgs.callPackage ./lib/codex-latest.nix { inherit lib inputs; };
         };
       }
     );

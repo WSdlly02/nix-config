@@ -45,11 +45,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797541480,
-        "narHash": "sha256-FO7B9+9SkzRv/tT1tbsBa2zk5147TWks6GxHTJLKdX0=",
+        "lastModified": 1797666056,
+        "narHash": "sha256-pb9ODzfe8sCV7CwViaDBxDI+sNyAtChbjFTp93AUfh0=",
         "owner": "ilysenko",
         "repo": "codex-desktop-linux",
-        "rev": "d39f7b22353799fb0631f4ead52c3e87f44ab89f",
+        "rev": "278b06bc76a920b311b0902dbced486eea91926b",
         "type": "github"
       },
       "original": {
@@ -120,11 +120,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "lastModified": 1797631142,
+        "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
         "type": "github"
       },
       "original": {
@@ -162,11 +162,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797337746,
-        "narHash": "sha256-aD8PbmWpqcoqNWgrkNrn+5FFae4q3c/HXhgU2pwT5yY=",
+        "lastModified": 1797588004,
+        "narHash": "sha256-aVgZ6aKZ+gdNGqLkr8kiwc0LDSWAD5KfGoMxuCg20VA=",
         "owner": "WSdlly02",
         "repo": "my-codes",
-        "rev": "688966547930f2eed66a0d203bc5d0d021a84875",
+        "rev": "d82e4242285390135a849c0743ae0c12100029ed",
         "type": "github"
       },
       "original": {
@@ -214,11 +214,11 @@
     "prismagent": {
       "flake": false,
       "locked": {
-        "lastModified": 1795079709,
-        "narHash": "sha256-N6TzM1b4/YO5dH1vfS7Ls8whI68n+Md52/UqSvJemxo=",
+        "lastModified": 1797588837,
+        "narHash": "sha256-TmSpzhs85VO98uHsbvV5IIkI/ET/RalCqSni11G59N8=",
         "ref": "refs/heads/main",
-        "rev": "4b29326fa9dd185f362d52769b6d2c8bf9fbf8ca",
-        "revCount": 153,
+        "rev": "0b9b00d4465fc4eba9cea9e9f1a1c4b286d1baef",
+        "revCount": 154,
         "type": "git",
         "url": "ssh://git@github.com/WSdlly02/PrismAgent.git"
       },
@@ -280,11 +280,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797556629,
-        "narHash": "sha256-orxftB6R2Y8RGMtcNyvl6rDz81o6MlTXODvMnaL+CqM=",
+        "lastModified": 1797653390,
+        "narHash": "sha256-mJpY8usW1BSEApaM87T8qPTCXXkeQBxUvCUh9eKEnhg=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "39d32b6d85a017ded83395cf74b350c4589cdf1b",
+        "rev": "1c7bcb5438d054a4b617b4ec66243a1f74fa1b20",
         "type": "github"
       },
       "original": {
