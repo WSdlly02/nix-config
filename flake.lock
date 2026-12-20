@@ -45,11 +45,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797666056,
-        "narHash": "sha256-pb9ODzfe8sCV7CwViaDBxDI+sNyAtChbjFTp93AUfh0=",
+        "lastModified": 1797686157,
+        "narHash": "sha256-TuJx6iNT2ZeCQSgzFSNbt0lEqn7eP1zHHkiIB3oQ4Cc=",
         "owner": "ilysenko",
         "repo": "codex-desktop-linux",
-        "rev": "278b06bc76a920b311b0902dbced486eea91926b",
+        "rev": "2538651b689f45278f197689c33cf200b221b004",
         "type": "github"
       },
       "original": {
@@ -77,6 +77,27 @@
       "original": {
         "type": "git",
         "url": "ssh://git@github.com/WSdlly02/deterministic-constrained-generator.git"
+      }
+    },
+    "ecoflow-rs": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797777219,
+        "narHash": "sha256-HwU0IrONzDAxu7BAE3lcA8w1hDJgMlPosgzFXvJdIq4=",
+        "owner": "WSdlly02",
+        "repo": "ecoflow-rs",
+        "rev": "da833368282dbce00f73e48c1db39f8d6fbf5427",
+        "type": "github"
+      },
+      "original": {
+        "owner": "WSdlly02",
+        "ref": "main",
+        "repo": "ecoflow-rs",
+        "type": "github"
       }
     },
     "flake-compat": {
@@ -120,11 +141,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797631142,
-        "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
+        "lastModified": 1797701612,
+        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
         "type": "github"
       },
       "original": {
@@ -184,11 +205,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797096694,
-        "narHash": "sha256-v1KzB3kZJOVwoT+qkSR74HQUAibiY2IwQQ2b5mkOLv0=",
+        "lastModified": 1797738913,
+        "narHash": "sha256-COL4jEWgB6NIbF2QJkcL0/aKqn+97DN2mds1YWVi2uE=",
         "owner": "nix-community",
         "repo": "NixOS-WSL",
-        "rev": "6a2ea98aec4075b2f2c255c75727f77fee7783ff",
+        "rev": "25bb10e2517a35bcb1415aa962fd0fe36e584ca5",
         "type": "github"
       },
       "original": {
@@ -248,6 +269,7 @@
         "atrust-rs": "atrust-rs",
         "codex-desktop-linux": "codex-desktop-linux",
         "deterministic-constrained-generator": "deterministic-constrained-generator",
+        "ecoflow-rs": "ecoflow-rs",
         "home-manager": "home-manager",
         "my-codes": "my-codes",
         "nixos-wsl": "nixos-wsl",
@@ -280,11 +302,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797653390,
-        "narHash": "sha256-mJpY8usW1BSEApaM87T8qPTCXXkeQBxUvCUh9eKEnhg=",
+        "lastModified": 1797731597,
+        "narHash": "sha256-Y8I+0CK30+qMQf6cTrmoZf6ibBicKwTOfHiwmMUbx1k=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "1c7bcb5438d054a4b617b4ec66243a1f74fa1b20",
+        "rev": "7f20ff3dfab3ff8ef4099cb401e565aba728c790",
         "type": "github"
       },
       "original": {

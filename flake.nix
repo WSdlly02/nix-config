@@ -23,6 +23,10 @@
       url = "github:ilysenko/codex-desktop-linux/main";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    ecoflow-rs = {
+      url = "github:WSdlly02/ecoflow-rs/main";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
     home-manager = {
       url = "github:nix-community/home-manager/master";
       inputs.nixpkgs.follows = "nixpkgs-unstable";

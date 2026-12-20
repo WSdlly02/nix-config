@@ -19,6 +19,7 @@ let
           # mihomo-updater
 
           dcg
+          ecoflow-rs
           ffmpeg
           telegram-desktop
 
@@ -44,6 +45,9 @@ let
           DisableTelemetry = true;
         };
       };
+
+      xdg.configFile."systemd/user/graphical-session.target.wants/ecoflowd.service".source =
+        "${pkgs.ecoflow-rs}/lib/systemd/user/ecoflowd.service";
 
       systemd.user.services.atrust-rs = {
         Unit.Description = "aTrust client service";
