@@ -27,8 +27,8 @@ looking-glass-client.overrideAttrs (old: rec {
     elfutils
     usbredir
   ];
-  postUnpack = ''
-    echo ${version} > source/VERSION
-    export sourceRoot="source/client"
+  postPatch = ''
+    echo ${version} > VERSION
+    cd client
   '';
 })

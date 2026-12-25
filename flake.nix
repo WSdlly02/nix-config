@@ -64,9 +64,9 @@
 
       homeConfigurations = {
         "wsdlly02@WSdlly02-PC" = import ./hosts/WSdlly02-PC/home.nix { inherit inputs pkgs'; };
-        "wsdlly02@WSdlly02-WSL" = import ./hosts/WSdlly02-WSL/home.nix { inherit inputs pkgs'; };
-        "wsdlly02@WSdlly02-SRV-JP" = import ./hosts/WSdlly02-SRV-JP/home.nix { inherit inputs pkgs'; };
         "wsdlly02@WSdlly02-RPi5" = import ./hosts/WSdlly02-RPi5/home.nix { inherit inputs pkgs'; };
+        "wsdlly02@WSdlly02-SRV-JP" = import ./hosts/WSdlly02-SRV-JP/home.nix { inherit inputs pkgs'; };
+        "wsdlly02@WSdlly02-WSL" = import ./hosts/WSdlly02-WSL/home.nix { inherit inputs pkgs'; };
       };
       nixosConfigurations = {
         "WSdlly02-PC" = import ./hosts/WSdlly02-PC/nixos.nix { inherit inputs pkgs'; };
@@ -77,8 +77,8 @@
       overlays.default =
         final: _prev:
         import ./pkgs {
-          pkgs = final;
           inherit inputs;
+          pkgs = final;
         };
     }
     // forExposedSystems (
