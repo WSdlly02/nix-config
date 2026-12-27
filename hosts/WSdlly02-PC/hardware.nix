@@ -17,6 +17,7 @@
     };
     limine = {
       enable = true;
+      efiInstallAsRemovable = true;
       extraEntries = ''
         /Windows 11
           protocol: efi
@@ -111,7 +112,6 @@
     # enableAllFirmware = true;
     firmwareCompression = "zstd";
     cpu.amd.updateMicrocode = true;
-    i2c.enable = true;
     # uinput.enable = true; # Enable /dev/uinput
     xone.enable = true;
   };
