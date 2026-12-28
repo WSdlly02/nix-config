@@ -1,6 +1,5 @@
 {
   config,
-  lib,
   pkgs,
   ...
 }:
@@ -42,43 +41,38 @@
   users.users.wsdlly02.extraGroups = [ "libvirtd" ];
   programs.virt-manager.enable = true;
 
-  boot =
-    let
-      pciIDs = [
-        "1002:13c0" # radeon graphics
-        "1002:1640" # audio
+  boot = {
+    kernelParams = [ "transparent_hugepage=madvise" ];
+    kernelModules = [
+      "kvm-amd"
+      "kvmfr"
+      "vfio_pci"
+      "vfio_iommu_type1"
+      "vfio"
+    ];
+    extraModulePackages = [ config.boot.kernelPackages.kvmfr ];
+    extraModprobeConfig = ''
+      options kvmfr static_size_mb=128
+    '';
+
+    initrd.availableKernelModules = [
+      "vfio_pci"
+      "vfio_iommu_type1"
+      "vfio"
+    ];
+    initrd.systemd.services.igpu-vfio = {
+      description = "Reserve the iGPU for Windows when the RX 6700 XT is boot VGA";
+      unitConfig.DefaultDependencies = false;
+      wantedBy = [ "sysinit.target" ];
+      before = [
+        "systemd-modules-load.service"
+        "systemd-udevd.service"
+        "systemd-udev-trigger.service"
       ];
-    in
-    {
-      kernelParams = [
-        "video=efifb:off"
-        ("vfio-pci.ids=" + lib.concatStringsSep "," pciIDs)
-        "transparent_hugepage=madvise"
-      ];
-      kernelModules = [
-        "kvm-amd"
-        "kvmfr"
-        "vfio_pci"
-        "vfio_iommu_type1"
-        "vfio"
-        # "vendor-reset" useless for igpu
-      ];
-      extraModulePackages = with config.boot.kernelPackages; [
-        kvmfr
-        # vendor-reset # useless for igpu
-      ];
-      extraModprobeConfig = ''
-        options vfio-pci ids=${lib.concatStringsSep "," pciIDs}
-        options kvmfr static_size_mb=128
-        softdep amdgpu pre: vfio-pci
-        softdep snd_hda_intel pre: vfio-pci
-      '';
-      initrd.kernelModules = [
-        "vfio_pci"
-        "vfio"
-        "vfio_iommu_type1"
-      ];
+      serviceConfig.Type = "oneshot";
+      script = builtins.readFile ./igpu-vfio.sh;
     };
+  };
   services.udev.extraRules = ''
     SUBSYSTEM=="kvmfr", GROUP="kvm", MODE="0660"
     KERNEL=="kvmfr0", OWNER="wsdlly02", GROUP="kvm", MODE="0660"
@@ -86,5 +80,4 @@
   environment.systemPackages = with pkgs; [
     looking-glass-client-dev
   ];
-  system.nixos.tags = [ "with-iGPUPassthr" ];
 }
