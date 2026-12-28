@@ -164,8 +164,9 @@ in
       # =========================
       # 8. NAT 设置 (POSTROUTING)
       # =========================
-      $IPTABLES -t nat -A POSTROUTING -s 192.168.0.0/16 -j MASQUERADE
-      $IPTABLES -t nat -A POSTROUTING -s 10.42.0.0/16 -j MASQUERADE
+      # 本机回环连接保留源地址，供 Samba 等服务判断访问权限。
+      $IPTABLES -t nat -A POSTROUTING -s 192.168.0.0/16 ! -o lo -j MASQUERADE
+      $IPTABLES -t nat -A POSTROUTING -s 10.42.0.0/16 ! -o lo -j MASQUERADE
     '';
     postStop = ''
       IPTABLES="${pkgs.iptables}/bin/iptables --wait"
