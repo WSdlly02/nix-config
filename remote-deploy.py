@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 import argparse
+import json
 import shlex
 import socket
 import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import quote
 
 TARGETS = {
     "wsdlly02-pc": "WSdlly02-PC",
@@ -41,7 +43,7 @@ def run_on_target(ssh_host: str | None, *args: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="在本机构建当前工作树的 NixOS 和 Home Manager，并部署到目标主机。",
-        epilog="在 -- 后追加 nix build 参数，例如 -- --show-trace -L。"
+        epilog="在 -- 后追加 nix build 参数，例如 -- --show-trace -L。",
     )
     parser.add_argument("target", choices=TARGETS, help="目标主机的 SSH 别名")
     parser.add_argument("--build-only", action="store_true", help="只在本机构建")
@@ -101,6 +103,17 @@ def main() -> None:
             switch = ["nixos-rebuild", "switch", "--store-path", str(nixos), "--sudo"]
             if ssh_host:
                 switch.extend(["--target-host", ssh_host, "--use-substitutes"])
+                nodes = json.loads((repo / "flake.lock").read_text())["nodes"]
+                locked = nodes["nixpkgs-unstable"]["locked"]
+                url = locked["url"]
+                separator = "&" if "?" in url else "?"
+                run_on_target(
+                    ssh_host,
+                    "nix",
+                    "flake",
+                    "prefetch",
+                    f"{url}{separator}narHash={quote(locked['narHash'], safe='')}",
+                )
             subprocess.run(switch, check=True)
             run_on_target(ssh_host, "test", "/run/current-system", "-ef", str(nixos))
         if home:
